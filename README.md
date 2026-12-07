@@ -13,13 +13,13 @@ else from the package, so you can also copy one anywhere and run it as a script.
 ## Install
 
 ```bash
-uv tool install "ghci[completion] @ git+https://github.com/maaroofunbxd/ghci"   # or: pip install git+https://...
+uv tool install "ghci[completion] @ git+https://github.com/maaroofc229-hub/ghci"   # or: pip install git+https://...
 ```
 
 You need Python 3.9 or newer, and `gh` logged in (`gh auth login`) or `GH_TOKEN` / `GITHUB_TOKEN` set. `ghclean` also
 needs git 2.38 or newer. The `completion` extra adds argcomplete, for tab completion of `ghci` options and repos
 (`eval "$(register-python-argcomplete ghci)"`). To use it as a dependency:
-`ghci @ git+https://github.com/maaroofunbxd/ghci@v0.1.0`.
+`ghci @ git+https://github.com/maaroofc229-hub/ghci@v0.1.0`.
 
 ## ghci
 
